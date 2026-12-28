@@ -1,0 +1,10 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Book Reselling System</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"><link href="assets/css/style.css" rel="stylesheet"></head><body class="d-flex flex-column min-vh-100">
+<nav class="navbar navbar-expand-lg navbar-dark"><div class="container"><a class="navbar-brand" href="index.php">📚 BookResell</a><button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#n"><span class="navbar-toggler-icon"></span></button>
+<div id="n" class="collapse navbar-collapse"><form class="d-flex mx-lg-3 my-2 flex-grow-1" action="index.php"><input type="hidden" name="r" value="book/index"><input class="form-control me-2" name="q" placeholder="Search title or author"><button class="btn btn-accent">Search</button></form>
+<ul class="navbar-nav ms-auto"><?php $u=$_SESSION['u']??null; if($u): ?>
+<li class="nav-item"><a class="nav-link" href="index.php?r=cart/index">Cart</a></li><li class="nav-item"><a class="nav-link" href="index.php?r=order/history">Orders</a></li>
+<?php if(in_array($u['role'],['seller','admin'])): ?><li class="nav-item"><a class="nav-link" href="index.php?r=book/mine">My Books</a></li><?php endif; if($u['role']==='admin'): ?><li class="nav-item"><a class="nav-link" href="index.php?r=admin/dashboard">Admin</a></li><?php endif; ?>
+<li class="nav-item"><a class="nav-link" href="index.php?r=auth/profile"><?=e($u['name'])?></a></li><li class="nav-item"><a class="nav-link" href="index.php?r=auth/logout">Logout</a></li>
+<?php else: ?><li class="nav-item"><a class="nav-link" href="index.php?r=auth/login">Login</a></li><li class="nav-item"><a class="nav-link" href="index.php?r=auth/register">Register</a></li><?php endif; ?></ul></div></div></nav>
+<main class="flex-grow-1"><div class="container mt-3"><?php if($m=flash()): ?><div class="alert alert-info"><?=e($m)?></div><?php endif; ?></div>

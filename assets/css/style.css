@@ -1,0 +1,1 @@
+:root{--brand:#1f4e79;--accent:#e08a1e}.navbar{background:var(--brand)}.hero{background:linear-gradient(135deg,var(--brand),#2f7fc1);color:#fff;padding:5rem 0}.btn-accent{background:var(--accent);color:#fff}.card-img-top{height:200px;object-fit:cover;background:#e9ecef}footer{background:#14344f;color:#cfd8e3}

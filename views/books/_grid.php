@@ -1,0 +1,3 @@
+<div class="row g-3"><?php foreach($books as $b): ?><div class="col-6 col-md-4 col-lg-3"><div class="card h-100 shadow-sm"><img class="card-img-top" src="<?=e($b['img']?:'assets/images/placeholder.svg')?>" alt="">
+<div class="card-body"><h6><?=e($b['title'])?></h6><small class="text-muted"><?=e($b['author'])?></small><div class="fw-bold mt-1">$<?=number_format($b['price'],2)?></div></div>
+<div class="card-footer bg-white"><a class="btn btn-sm btn-outline-primary" href="index.php?r=book/show&id=<?=$b['id']?>">Details</a></div></div></div><?php endforeach; if(!$books)echo '<p>No books found.</p>'; ?></div>

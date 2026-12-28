@@ -1,0 +1,1 @@
+<div class="container mt-4"><?php require 'views/admin/_nav.php'; ?><table class="table"><tr><th>ID</th><th>Name</th><th>Email</th><th>Role</th></tr><?php foreach($users as $u): ?><tr><td><?=$u['id']?></td><td><?=e($u['name'])?></td><td><?=e($u['email'])?></td><td><?=e($u['role'])?></td></tr><?php endforeach; ?></table></div>

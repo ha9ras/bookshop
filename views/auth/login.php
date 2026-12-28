@@ -1,0 +1,2 @@
+<div class="container mt-5" style="max-width:420px"><h3>Login</h3><form method="post"><?=csrf()?><input class="form-control mb-2" type="email" name="email" placeholder="Email" required><input class="form-control mb-2" type="password" name="password" placeholder="Password" required>
+<div class="form-check mb-3"><input class="form-check-input" type="checkbox" name="remember" id="r"><label class="form-check-label" for="r">Remember me</label></div><button class="btn btn-primary w-100">Login</button></form></div>

@@ -1,0 +1,2 @@
+<div class="container mt-4" style="max-width:560px"><h3>Checkout</h3><?php $t=0; foreach($items as $i)$t+=$i['price']*$i['quantity']; ?><p>Total: <b>$<?=number_format($t,2)?></b></p><form method="post"><?=csrf()?><input class="form-control mb-2" name="address" placeholder="Shipping address" required minlength="5">
+<select class="form-select mb-3" name="method"><option value="card">Credit card</option><option value="wallet">Wallet</option><option value="cash">Cash on delivery</option></select><button class="btn btn-accent">Place Order</button></form></div>

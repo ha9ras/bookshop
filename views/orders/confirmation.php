@@ -1,0 +1,1 @@
+<div class="container mt-5 text-center"><h2>✅ Order #<?=$o['id']?> confirmed</h2><p>Total $<?=number_format($o['total'],2)?> · Status: <?=e($o['status'])?></p><a class="btn btn-primary" href="index.php?r=order/invoice&id=<?=$o['id']?>">View Invoice</a></div>

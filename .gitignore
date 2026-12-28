@@ -1,0 +1,13 @@
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Environment & logs
+.env
+*.log
+
+# Uploaded book images (keep .htaccess)
+assets/images/uploads/*
+!assets/images/uploads/.htaccess

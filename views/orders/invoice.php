@@ -1,0 +1,2 @@
+<div class="container mt-4" style="max-width:720px"><h3>Invoice #<?=$o['id']?></h3><p><?=e($o['name'])?> (<?=e($o['email'])?>)<br>Ship to: <?=e($o['address'])?><br>Date: <?=e($o['created_at'])?></p><table class="table"><tr><th>Book</th><th>Qty</th><th>Price</th></tr>
+<?php foreach($l as $x): ?><tr><td><?=e($x['title'])?></td><td><?=$x['quantity']?></td><td>$<?=number_format($x['price'],2)?></td></tr><?php endforeach; ?></table><h5 class="text-end">Total: $<?=number_format($o['total'],2)?></h5><button class="btn btn-secondary" onclick="print()">Print</button></div>

@@ -1,0 +1,6 @@
+<div class="container mt-4" style="max-width:640px"><h3><?=$b?'Edit':'Add'?> Book</h3><form method="post" enctype="multipart/form-data"><?=csrf()?>
+<input class="form-control mb-2" name="title" placeholder="Title" required value="<?=e($b['title']??'')?>"><input class="form-control mb-2" name="author" placeholder="Author" required value="<?=e($b['author']??'')?>">
+<select class="form-select mb-2" name="category_id"><?php foreach($cats as $c): ?><option value="<?=$c['id']?>" <?=($b['category_id']??0)==$c['id']?'selected':''?>><?=e($c['name'])?></option><?php endforeach; ?></select>
+<input class="form-control mb-2" type="number" step="0.01" min="0" name="price" placeholder="Price" required value="<?=e($b['price']??'')?>"><input class="form-control mb-2" type="number" min="1" name="quantity" value="<?=e($b['quantity']??1)?>">
+<select class="form-select mb-2" name="status"><?php foreach(['available','sold','hidden'] as $s): ?><option <?=($b['status']??'')===$s?'selected':''?>><?=$s?></option><?php endforeach; ?></select>
+<textarea class="form-control mb-2" name="description" rows="4" placeholder="Description"><?=e($b['description']??'')?></textarea><input class="form-control mb-3" type="file" name="image" accept="image/*"><button class="btn btn-primary">Save</button></form></div>
